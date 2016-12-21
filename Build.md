@@ -2,17 +2,16 @@
 The build method for FULLOCK is explained below.
 
 1. Install prerequisites before compiling
-- Debian / Ubuntu
 
+- Debian / Ubuntu
  ```
-aptitude update
-aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fakeroot dpkg-dev devscripts libtool pkg-config
+$ sudo aptitude update
+$ sudo aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fakeroot dpkg-dev devscripts libtool pkg-config
  ```
 
 - Fedora / CentOS
-
  ```
-yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool
+$ sudo yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool
  ```
 
 1. Clone source codes from Github
