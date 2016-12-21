@@ -2,17 +2,16 @@
 FULLOCKをビルドする方法を説明します。
 
 1. 事前環境
-- Debian / Ubuntu
 
+- Debian / Ubuntu
  ```
-aptitude update
-aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fakeroot dpkg-dev devscripts libtool pkg-config
+$ sudo aptitude update
+$ sudo aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fakeroot dpkg-dev devscripts libtool pkg-config
  ```
 
 - Fedora / CentOS
-
  ```
-yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool
+$ sudo yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool
  ```
 
 1. clone
