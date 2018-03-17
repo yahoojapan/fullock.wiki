@@ -1,4 +1,4 @@
-# FULOCK [![To Japanese](https://github.com/yahoojapan/fullock/wiki/images/en.png)](Home_jpn)
+# FULLOCK [![To Japanese](https://github.com/yahoojapan/fullock/wiki/images/en.png)](Home_jpn)
 **FULLOCK** (Fast User Level LOCK library) is a low-level lock library that provides secure, fast locking from multiprocess, multi-threading.
 
 ## Reasons why FULLOCK is necessary
