@@ -11,13 +11,13 @@ $ sudo aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fake
 
 - Fedora / CentOS
  ```
-$ sudo yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool
+$ sudo yum install git gcc-c++ make libtool
  ```
 
 1. clone
 
  ```
-$ git clone git@github.com:yahoojapan/k2hftfuse.git
+$ git clone git@github.com:yahoojapan/fullock.git
  ```
 
 1. ビルド、インストール：FULLOCK
