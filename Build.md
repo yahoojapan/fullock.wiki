@@ -5,8 +5,8 @@ The build method for FULLOCK is explained below.
 
 - Debian / Ubuntu
  ```
-$ sudo aptitude update
-$ sudo aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fakeroot dpkg-dev devscripts libtool pkg-config
+$ sudo apt update
+$ sudo apt install git autoconf automake libtool g++
  ```
 
 - Fedora / CentOS
